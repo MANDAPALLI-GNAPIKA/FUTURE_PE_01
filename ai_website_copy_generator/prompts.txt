@@ -1,0 +1,15 @@
+Act as a professional website copywriter.
+
+Generate website content for a local business.
+
+Business Name: {name}
+Business Type: {type}
+Location: {location}
+Services: {services}
+
+Requirements:
+1. Write a Homepage section with a strong value proposition
+2. Write a Services section describing each service clearly
+3. Write 3 Call-To-Actions (CTA) (booking/contact/enquiry)
+4. Keep the tone suitable for the business type
+5. Make content simple, persuasive, and website-ready

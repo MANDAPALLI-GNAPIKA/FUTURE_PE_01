@@ -1,0 +1,4 @@
+Business Name: Glow Studio
+Business Type: Hair Salon
+Location: Hyderabad
+Services: Haircut, Hair Coloring, Hair Spa
